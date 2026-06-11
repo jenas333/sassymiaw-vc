@@ -1,0 +1,16 @@
+{
+  "name": "discord-bot-template",
+  "version": "1.0.0",
+  "description": "Prefix-based Discord bot template (discord.js v14)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.15.0",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "@discordjs/voice": "^1.14.0",
+    "play-dl": "^1.10.5"
+  }
+}
